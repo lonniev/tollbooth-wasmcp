@@ -1,0 +1,1 @@
+- The sample operator catalog no longer lists `weather_notarize_ledger`, `weather_get_notarization_proof`, or `weather_list_notarizations`. OpenTimestamps ledger notarization left the Tollbooth economy in tollbooth-dpyc 0.139.0, and those tools are not part of a current operator.
