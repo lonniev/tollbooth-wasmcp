@@ -933,57 +933,6 @@
     }
   },
   {
-    "name": "weather_notarize_ledger",
-    "description": "Build a Merkle tree of all patron balances and submit the root\nto Bitcoin via Op",
-    "inputSchema": {
-      "additionalProperties": false,
-      "properties": {},
-      "type": "object"
-    }
-  },
-  {
-    "name": "weather_get_notarization_proof",
-    "description": "Generate a Merkle inclusion proof that a patron's balance was\nincluded in a Bitc",
-    "inputSchema": {
-      "additionalProperties": false,
-      "properties": {
-        "notarization_id": {
-          "type": "string",
-          "description": "The notarization record ID."
-        },
-        "npub": {
-          "type": "string",
-          "description": "The patron's Nostr public key (npub1...)."
-        }
-      },
-      "required": [
-        "notarization_id",
-        "npub"
-      ],
-      "type": "object"
-    }
-  },
-  {
-    "name": "weather_list_notarizations",
-    "description": "List recent Bitcoin notarization records.",
-    "inputSchema": {
-      "additionalProperties": false,
-      "properties": {
-        "limit": {
-          "default": 20,
-          "type": "integer",
-          "description": "Maximum records to return (default 20)."
-        },
-        "status": {
-          "default": "",
-          "type": "string",
-          "description": "Optional filter (e.g., 'submitted', 'confirmed')."
-        }
-      },
-      "type": "object"
-    }
-  },
-  {
     "name": "weather_current",
     "description": "Get current weather conditions for a location.\n\nReturns temperature, wind speed,",
     "inputSchema": {
